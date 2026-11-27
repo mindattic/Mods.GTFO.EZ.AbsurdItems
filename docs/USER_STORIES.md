@@ -39,7 +39,7 @@ _Nothing recorded yet._
 | GAI-T16 | 2026-10-19 | chore | closed | Bump GTFO.EZ.AbsurdItems to v14.0.0 with the GTFO.EZ family; changelog for GAI-T14/T15, and config/README wording that Hand Grenade damage counts the damage boosts (user request) | b927b53 |
 | GAI-T17 | 2026-10-19 | docs | closed | Mark everything new as confirmed in play: drop the not-yet-confirmed notes from the READMEs and config text (user confirmed after in-game testing) | 4021ccc |
 | GAI-T18 | 2026-10-20 | docs | closed | Publish GTFO.EZ.AbsurdItems docs to GitHub Pages via the shared Agency DocFX pipeline: run adopt-docs-site.ps1 (README.md as home page, docs/*.md as articles, API reference only where the code builds in CI), enable Pages with build_type=workflow, set the repo homepage URL, retire tools/build-readme.ps1 and README.htm, confirm the docs Actions run is green and https://mindattic.github.io/GTFO.EZ.AbsurdItems/ returns 200. Depends on MAT-T8. | .github/workflows/docs.yml |
-| GAI-T19 | 2026-10-20 | chore | open | Bug hunt: run an exhaustive /bughunt over the whole repo and fix every real bug found (each fix under its own fix ticket), then hunt again; close this only when a full pass finds nothing | user request 2026-10-20: approved repo sweep gap-fill (resets the untracked v14 bughunt partial) |
+| GAI-T19 | 2026-10-20 | chore | closed | Bug hunt: run an exhaustive /bughunt over the whole repo and fix every real bug found (each fix under its own fix ticket), then hunt again; close this only when a full pass finds nothing | 3e2a59069190236bc4b4c2acfb60efa24da271c2 |
 | GAI-T20 | 2026-10-21 | docs | closed | Update USER_STORIES.md | — |
 | GAI-T21 | 2026-10-22 | docs | closed | Update USER_STORIES.md | — |
 | GAI-T22 | 2026-10-24 | docs | closed | Update USER_STORIES.md | — |
@@ -54,8 +54,8 @@ _Nothing recorded yet._
 | GAI-T31 | 2026-11-02 | fix | closed | Bughunt sweep, two passes: find and fix real bugs across tracked source (user request 2026-11-02) | — |
 | GAI-T32 | 2026-11-02 | fix | closed | Fix the open items the 2026-11-02 bughunt left for decision (host grenade removal waits for thrower fuse, reset fuse on reused glowsticks) | — |
 | GAI-T33 | 2026-11-05 | docs | open | Add golden-rule compatibility note to AGENTS.md (mirrors GTFO.EZ's G.EZ-T112 note) | — |
-| GAI-T34 | 2026-11-05 | chore | open | Bump BepInExPack_GTFO dependency to 3.2.4 and release v20.0.0 | — |
-| GAI-T35 | 2026-11-05 | docs | open | Audit README(s) for accuracy against current code/config and v20 release | — |
+| GAI-T34 | 2026-11-05 | chore | closed | Bump BepInExPack_GTFO dependency to 3.2.4 and release v20.0.0 | already done: b8044fc + a5a0ee2 (v20.0.0, BepInExPack 3.2.4) |
+| GAI-T35 | 2026-11-05 | docs | closed | Audit README(s) for accuracy against current code/config and v20 release | already done: fcf15ed (README v20 audit) |
 | GAI-T36 | 2026-11-06 | feature | closed | A Hand Grenade pickup gives 2-5 grenades (random) instead of one, and the grenade carry cap is 20 | 46e29c8 |
 | GAI-T37 | 2026-11-06 | feature | closed | Halo grenades: thrown instantly (no charge-up) with Halo's throw angle/speed/gravity/bounce converted to GTFO units; split into a Frag Grenade (detonates on hitting an enemy) and a Plasma Grenade (sticks to the enemy it hits, which panics and runs away or toward other enemies, never at the player) | b0e06f0 |
 | GAI-T38 | 2026-11-06 | fix | closed | Team-visible artifact buffs (event-log line on every machine per pickup + team summary) and breadcrumbs for every agent, not just the local player | G.EZ-T122 f1ffe5e |
@@ -65,3 +65,7 @@ _Nothing recorded yet._
 | GAI-T42 | 2026-11-06 | chore | closed | Publish v21.0.0 to Thunderstore | e957446 |
 | GAI-T43 | 2026-11-06 | feature | closed | /publish: bumps all four GTFO.EZ mods in lockstep, builds each dist zip, publishes to Thunderstore in dependency order, commits and pushes | 45cd728 |
 | GAI-T44 | 2026-11-10 | chore | closed | Crash recovery: commit the command-catalog sync (.agent/commands/*.md) and regenerated docs/USER_STORIES.md left uncommitted by the session crash | — |
+| GAI-T45 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended bughunt loop, no concrete defect |
+| GAI-T46 | 2026-11-27 | feature | open | AbsurdItems is documented and ready for the v22 family release | — |
+| GAI-T47 | 2026-11-27 | feature | open | AGENTS.md carries the GTFO.EZ compatibility golden rule and the READMEs match v22 | — |
+| GAI-T48 | 2026-11-27 | docs | open | README.md and package/README.md match v22: host-following loot settings (HostLevelSettings), Frag/Plasma grenades, artifact tally, and a link to the Thunderstore listing GtfoEZAbsurdItems | — |
