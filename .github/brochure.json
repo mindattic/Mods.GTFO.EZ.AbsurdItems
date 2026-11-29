@@ -41,6 +41,9 @@
     "lang": "powershell",
     "code": "git clone --recurse-submodules https://github.com/mindattic/Mods.GTFO.EZ.AbsurdItems.git\ncd Mods.GTFO.EZ.AbsurdItems\n.\\build.ps1 -Profile \"My Profile\""
   },
+  "screenshots": [
+    { "src": "logo.png", "caption": "Absurd Items cover art", "alt": "GTFO prisoners behind a spread of glowing grenades, stim syringes and an artifact, with buff icons for health, damage and stealth" }
+  ],
   "stack": ["C#", ".NET 6", "BepInEx 6 IL2CPP", "HarmonyX", "GTFO-API", "Thunderstore"],
   "ecosystem": {
     "title": "Part of the GTFO.EZ family",
