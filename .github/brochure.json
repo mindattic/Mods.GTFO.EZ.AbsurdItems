@@ -1,0 +1,68 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mindattic/MindAttic.Agency/main/shared/brochure/brochure.schema.json",
+  "name": "GTFO.EZ.AbsurdItems",
+  "kind": "mod",
+  "tagline": "Halo grenades, Doom stims and artifacts that matter.",
+  "summary": "GTFO.EZ.AbsurdItems changes GTFO's items and pickups: artifacts buff whoever grabs them, Halo 3's Frag and Plasma Grenades throw the instant you press fire, a Stim Pack overheals to 200%, and loot becomes small kits. Every feature has its own switch.",
+  "pitchTitle": "Pick it up. Feel the difference.",
+  "pitch": [
+    "In vanilla GTFO an artifact is a number toward your boosters and a consumable is whatever the locker happened to hold. AbsurdItems makes the things you pick up change how the next room goes.",
+    "Artifacts now buff whoever picks them up for the rest of the level, and glow in their category's colour so you can see the reward from across the room. Two new grenades are built on Halo 3's own numbers, converted to GTFO's metres: a bouncing Frag that blows on contact, and a sticky Plasma that sends the enemy wearing it running. A Stim Pack overheals like Doom's and gives you fifteen seconds of extra damage.",
+    "Lockers, boxes and the floor hand out a few small health, tool and ammo kits plus those grenades and stims, with most of it lying out in the open. Glowing breadcrumbs mark every container, door and area the team has already done.",
+    "No game files are shipped or edited. Every feature can be switched off and retuned in the config, and in multiplayer the settings that shape the level follow the host, so everyone's loot matches."
+  ],
+  "audience": [
+    { "title": "Co-op groups who want more toys", "text": "Grenades that always land the same way on every screen, stims that let you push, and artifacts worth detouring for." },
+    { "title": "GTFO.EZ players", "text": "It installs with GTFO.EZ automatically and takes over its artifact and kit-loot settings, carrying your old values across once." },
+    { "title": "Halo fans", "text": "Throw speed, gravity, fuses, blast radii and damage ratios come from Halo 3, with every value and its source commented in the code." },
+    { "title": "Players who get lost", "text": "Breadcrumb markers show what's been looted and which way the team has come, in each player's own colour." }
+  ],
+  "features": [
+    { "title": "Artifact buffs", "text": "Each **Bold** adds 5% max health, each **Aggressive** 5% damage and each **Muted** makes you 5% harder to detect, for the level. The event log keeps the team's tally." },
+    { "title": "Artifact glow", "text": "Artifacts still in the level glow and tint in their category's colour: Aggressive red, Muted blue, Bold green." },
+    { "title": "Frag Grenade", "text": "Thrown instantly at Halo 3's 30.5 m/s. It bounces, then goes off 0.5 s after hitting the ground, or the moment it hits an enemy." },
+    { "title": "Plasma Grenade", "text": "Sticks to the first thing it hits. An enemy wearing one stops attacking and runs, sometimes straight into its friends." },
+    { "title": "Stim Pack", "text": "Heals 33% of max health and can overheal to 200%, draining back down, plus 33% more damage for 15 seconds." },
+    { "title": "Consumables are kits", "text": "Lockers and boxes hold small health, tool and ammo kits of one or two charges, adding about 20% to a zone's normal resource packs." },
+    { "title": "Loot mix", "text": "Grenades and Stim Packs join the kits in the same lottery, and 60% of the loot lies out in the open instead of in boxes." },
+    { "title": "Breadcrumbs", "text": "A glowing marker drops at every opened container, unlocked or opened door and newly entered area, once per level." },
+    { "title": "In sync for the whole team", "text": "Every throw flies on every game with the same result. Loot and pickup settings follow the host when GTFO.EZ is installed." }
+  ],
+  "stepsTitle": "Getting it into your game",
+  "steps": [
+    { "title": "Install it", "text": "Add **GtfoEZAbsurdItems** from Thunderstore, or install GTFO.EZ, which pulls it in for you." },
+    { "title": "Launch once", "text": "BepInEx writes `MindAttic.GTFO.EZ.AbsurdItems.cfg` with every feature on by default." },
+    { "title": "Switch and tune", "text": "Each feature has its own on/off switch and numbers. `[0. Mod] Enabled` turns the whole mod off." },
+    { "title": "Drop in", "text": "Find grenades and stims as loot, grab artifacts for buffs, and follow the breadcrumbs." }
+  ],
+  "quickstart": {
+    "title": "Build it from source",
+    "text": "Needs the .NET 6 SDK and a GTFO mod-manager profile with BepInEx installed.",
+    "lang": "powershell",
+    "code": "git clone --recurse-submodules https://github.com/mindattic/Mods.GTFO.EZ.AbsurdItems.git\ncd Mods.GTFO.EZ.AbsurdItems\n.\\build.ps1 -Profile \"My Profile\""
+  },
+  "stack": ["C#", ".NET 6", "BepInEx 6 IL2CPP", "HarmonyX", "GTFO-API", "Thunderstore"],
+  "ecosystem": {
+    "title": "Part of the GTFO.EZ family",
+    "text": [
+      "AbsurdItems is a GTFO.EZ companion. It works on its own, and every GTFO.EZ install brings it along as a pinned Thunderstore dependency. The four family mods share one version number and release together.",
+      "It compiles in GTFO.EZ.Shared, so it has the same Insert and Delete keys for team-wide infinite health and ammo, and with several family mods installed only one answers them."
+    ],
+    "related": [
+      { "name": "Mods.GTFO.EZ", "text": "The core easy-mode mod that pulls this in" },
+      { "name": "Mods.GTFO.EZ.AbsurdWeapons", "text": "Eighteen new weapons" },
+      { "name": "Mods.GTFO.EZ.AbsurdMoves", "text": "Double jump, slides, dodges and bullet time" },
+      { "name": "Mods.GTFO.EZ.Shared", "text": "The shared code, including the kit loot" }
+    ]
+  },
+  "status": {
+    "stage": "Released",
+    "headline": "v21 is live on Thunderstore; v22 ships with the family",
+    "text": "Host-following loot settings, Halo 3 grenades and the team artifact tally are in. v22 writes down the compatibility rule with GTFO.EZ and brings the docs up to date, then ships in the family's lockstep release.",
+    "milestone": "AbsurdItems v22 release: loot settings follow the host, the GTFO.EZ compatibility rule is documented, and the listing shows v22."
+  },
+  "callToAction": "Grab something absurd",
+  "links": [
+    { "label": "GtfoEZAbsurdItems on Thunderstore", "url": "https://thunderstore.io/c/gtfo/p/MindAttic/GtfoEZAbsurdItems/" }
+  ]
+}
