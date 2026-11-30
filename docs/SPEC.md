@@ -10,6 +10,8 @@ status: living
 > in the tree. `docs/RELEASE.md` says which part of this the current milestone delivers.
 
 ## 1. Product definition
+In `docs/ECOSYSTEM.md` (the workspace's source), this repo is a product in the Mods family, a GTFO.EZ family member built on Mods.GTFO.EZ.Shared and released with the family by Mods.GTFO.EZ.
+
 GTFO.EZ.AbsurdItems is the GTFO.EZ family's item and loot mod: artifact buffs, glow and breadcrumbs, consumables as
 kits, a configurable loot mix, Halo-style Frag and Plasma grenades and a Stim Pack. GtfoEZ depends on it on
 Thunderstore. The finished product is the v22 release: loot settings follow the host, the compatibility rule with
@@ -64,6 +66,7 @@ The v22 package itself ships with the family release (G.EZ-T143 in Mods.GTFO.EZ)
 - BepInExPack_GTFO and GTFO-API on the current GTFO build. Old settings migrate once from GTFO.EZ/AbsurdWeapons.
 
 ## 6. Interfaces and dependencies
+- **Platform (per `docs/ECOSYSTEM.md`):** common code: Mods.GTFO.EZ.Shared; shipping: the family release in Mods.GTFO.EZ (G.EZ-T143, which requires GAI-T33 and GAI-T48); the plan: MindAttic.Tickets.
 - **Compiles in:** Mods.GTFO.EZ.Shared. **Depended on by:** GtfoEZ (Thunderstore). **Receives settings from:** GTFO.EZ.
 - **Released by:** the lockstep family `/publish` in Mods.GTFO.EZ.
 
@@ -74,3 +77,4 @@ The v22 package itself ships with the family release (G.EZ-T143 in Mods.GTFO.EZ)
 | Date | Change to scope | Ticket |
 |---|---|---|
 | 2026-11-30 | Specification written from overview, BIBLE, RELEASE, code and ticket history | MAT-T399 |
+| 2026-11-30 | MAT-T462 source-to-sea pass: 1 renamed (GAI-T33), 0 buckets dissolved, 0 requires added here (G.EZ-T143 now requires GAI-T33 and GAI-T48), 0 platform re-points | MAT-T474 |
