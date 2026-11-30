@@ -29,12 +29,12 @@ A GTFO.EZ companion mod for item and pickup changes: artifact buffs, Halo grenad
 |---|---|---|---|
 | 900 | GAI-T46 v22 release readiness | Docs and compatibility rule ready for v22 | GAI-T47 Docs and compatibility rule (990): GAI-T33, GAI-T48 |
 
-The release itself is G.EZ-T143 in Mods.GTFO.EZ (the family `/publish`).
+The release itself is G.EZ-T143 in Mods.GTFO.EZ (the family `/publish`). The whole product, built and unbuilt,
+is in [`SPEC.md`](SPEC.md); this milestone is its last.
 
 ## 5. Out of scope (not before this milestone)
-- New items, consumables or loot systems.
-- Syncing personal values (Stim Pack numbers, artifact percentages) beyond the local-only audit's findings.
-- Open-ended bug hunts.
+None: this milestone finishes the product. Ideas rejected for good are in `docs/SPEC.md` §2.2 "Never in the
+product".
 
 ## 6. Current verified state
 - GtfoEZAbsurdItems 21.0.0 is live on Thunderstore (API, 2026-11-27).
@@ -45,3 +45,6 @@ The release itself is G.EZ-T143 in Mods.GTFO.EZ (the family `/publish`).
 - 2026-11-27 — charter drafted from README/git log/tickets; Legion vote: Approve, plurality quorum reached,
   5 of 9 voters answered, consensus 1.0, no dissent.
 - Triage (G.EZ-T147): 4 open → done 2 (T34, T35), duplicate 0, wont-do 1 (T45), kept 1 (T33), new tasks 1 (T48).
+- 2026-11-30 — MAT-T360 consolidation: 4 open → done 0, superseded 0, wont-do 0, kept 4 (README targets reworded
+  to `docs/overview.md` and `package/README.md`); spec: built 10, active 2, next milestones 0 stories (MS-59 is
+  the finished product).

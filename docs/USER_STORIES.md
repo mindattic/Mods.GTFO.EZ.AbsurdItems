@@ -67,5 +67,19 @@ _Nothing recorded yet._
 | GAI-T44 | 2026-11-10 | chore | closed | Crash recovery: commit the command-catalog sync (.agent/commands/*.md) and regenerated docs/USER_STORIES.md left uncommitted by the session crash | — |
 | GAI-T45 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended bughunt loop, no concrete defect |
 | GAI-T46 | 2026-11-27 | feature | open | AbsurdItems is documented and ready for the v22 family release | — |
-| GAI-T47 | 2026-11-27 | feature | open | AGENTS.md carries the GTFO.EZ compatibility golden rule and the READMEs match v22 | — |
-| GAI-T48 | 2026-11-27 | docs | open | README.md and package/README.md match v22: host-following loot settings (HostLevelSettings), Frag/Plasma grenades, artifact tally, and a link to the Thunderstore listing GtfoEZAbsurdItems | — |
+| GAI-T47 | 2026-11-27 | feature | open | AGENTS.md carries the GTFO.EZ compatibility golden rule, and docs/overview.md and package/README.md match v22 | — |
+| GAI-T48 | 2026-11-27 | docs | open | docs/overview.md and package/README.md match v22: host-following loot settings (HostLevelSettings), Frag/Plasma grenades, artifact tally, and a link to the Thunderstore listing GtfoEZAbsurdItems | — |
+| GAI-T49 | 2026-11-27 | feature | wont-do | MS-59 check #2 (exists) fails: Thunderstore listing MindAttic/GtfoEZAbsurdItems shows the milestone release | portfolio reset: covered by the milestone's own tasks; the check passes when they are done (steward does not re-propose a declined check ticket) |
+| GAI-T50 | 2026-11-29 | feature | closed | Replace the README-rendered GitHub Page with a marketing brochure (.github/brochure.json, shared Agency generator, MAT-T356) | 86c37d5 |
+| GAI-T51 | 2026-11-29 | chore | closed | README.md becomes the standard short pointer to the repo's MindAttic docs wiki page; its full content moves to docs/overview.md, the wiki front page (MAT-T355) | — |
+| GAI-T52 | 2026-11-30 | feature | closed | Built: artifact buffs, kit consumables, loot mix, Halo grenades and the Stim Pack | built: shipped in GtfoEZAbsurdItems v21 (8571d01); docs/overview.md |
+| GAI-T53 | 2026-11-30 | feature | closed | Built: artifacts that buff the team and are easy to find | built: shipped in GtfoEZAbsurdItems v21 (8571d01); docs/overview.md |
+| GAI-T54 | 2026-11-30 | feature | closed | As a player, I want collected artifacts to buff the team ([Artifacts]), so that picking them up pays off in the run | built: shipped in GtfoEZAbsurdItems v21 (8571d01); docs/overview.md |
+| GAI-T55 | 2026-11-30 | feature | closed | As a player, I want artifacts to glow, so that I can spot them | built: shipped in GtfoEZAbsurdItems v21 (8571d01); docs/overview.md |
+| GAI-T56 | 2026-11-30 | feature | closed | As a player, I want breadcrumbs ([Breadcrumbs]) that lead me through the level, so that I don't lose my way | built: shipped in GtfoEZAbsurdItems v21 (8571d01); docs/overview.md |
+| GAI-T57 | 2026-11-30 | feature | closed | Built: kit consumables, the loot mix, grenades and the Stim Pack | built: shipped in GtfoEZAbsurdItems v21 (8571d01); docs/overview.md |
+| GAI-T58 | 2026-11-30 | feature | closed | As a player, I want consumables to come as kits, so that one pickup refills a useful amount | built: shipped in GtfoEZAbsurdItems v21 (8571d01); docs/overview.md |
+| GAI-T59 | 2026-11-30 | feature | closed | As a player, I want to set what loot spawns and how much ([Loot]), so that a run has the supplies I like | built: shipped in GtfoEZAbsurdItems v21 (8571d01); docs/overview.md |
+| GAI-T60 | 2026-11-30 | feature | closed | As a player, I want a Stim Pack consumable ([Stim Pack]) that heals and boosts me | built: shipped in GtfoEZAbsurdItems v21 (8571d01); docs/overview.md |
+| GAI-T61 | 2026-11-30 | feature | closed | Built: host and clients hold the same items and the host's loot settings | built: 819e2df (GAI-T39), becaa92 (GAI-T40) |
+| GAI-T62 | 2026-11-30 | feature | closed | As a player, I want to install AbsurdItems from its Thunderstore listing, pulled in by GtfoEZ | built: v21.0.0 (8571d01), https://thunderstore.io/c/gtfo/p/MindAttic/GtfoEZAbsurdItems/ |
