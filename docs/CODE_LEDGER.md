@@ -5,7 +5,7 @@ Every tracked source file and the ticket in this repo's tree that accounts for i
 `tickets ledger Mods.GTFO.EZ.AbsurdItems`. Rows marked `assigned`
 are written by agents and kept on regeneration; a folder row (ending in `/`) covers every file under it.
 
-**Accounted: 22 of 22 files (100%).** Unseated: 0. Unaccounted: 0.
+**Accounted: 23 of 23 files (100%).** Unseated: 0. Unaccounted: 0.
 
 ## Assigned
 
@@ -45,6 +45,7 @@ are written by agents and kept on regeneration; a folder row (ending in `/`) cov
 | `src/GTFO.EZ.AbsurdItems/Blast.cs` | accounted | GAI-T71 | assigned |  |
 | `src/GTFO.EZ.AbsurdItems/Breadcrumbs.cs` | accounted | GAI-T56 | assigned |  |
 | `src/GTFO.EZ.AbsurdItems/ConfigImport.cs` | accounted | GAI-T8 | assigned |  |
+| `src/GTFO.EZ.AbsurdItems/ConfigMigrations.cs` | accounted | GAI-T66 | assigned |  |
 | `src/GTFO.EZ.AbsurdItems/ConsumablesAreKits.cs` | accounted | GAI-T57 | assigned |  |
 | `src/GTFO.EZ.AbsurdItems/DataBlocks.cs` | accounted | GAI-T72 | assigned |  |
 | `src/GTFO.EZ.AbsurdItems/GrenadePanic.cs` | accounted | GAI-T37 | assigned |  |
