@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased (v22, with the family)
+
+- **Family plumbing from GTFO.EZ.Shared (build-up, GAI-T68 to T70).** Changed defaults, the host's
+  level settings and the grenades' sounds now run on GTFO.EZ.Shared's one copy (`ConfigDefaults`,
+  `HostValues`, `GameSounds`; Shared pinned at 3f4d61a, GAI-T64). Nothing to change in your `.cfg`: the
+  old `[Internal] AbsurdItems Default Migration Version` is carried into `[Internal] Config Migration
+  Version` once, so no default moves again over a value you set. The host's level settings are now
+  held to the same ranges as your own (a host value below a setting's minimum is clamped).
+- **Kit loot lives here (GAI-T63).** The kit lottery moved in from GTFO.EZ.Shared, its only user; no
+  change in play.
+
 ## 21.0.0
 
 - **Loot settings follow the host (GAI-T40).** With GTFO.EZ installed, everything here that shapes

@@ -2,7 +2,7 @@
 
 ![GTFO.EZ.AbsurdItems](../logo.png)
 
-*(Listed on Thunderstore as `GtfoEZAbsurdItems`. Package names there can only use letters, numbers
+*(Listed on Thunderstore as [`GtfoEZAbsurdItems`](https://thunderstore.io/c/gtfo/p/MindAttic/GtfoEZAbsurdItems/). Package names there can only use letters, numbers
 and underscores, so they can't contain a period.)*
 
 GTFO.EZ.AbsurdItems is a GTFO.EZ companion mod, built on [GTFO.EZ](https://github.com/mindattic/GTFO.EZ)'s core: it carries GTFO.EZ's shared code (the Insert/Delete infinite health and ammo toggles, and MessageHelper, which puts on-screen messages wherever they fit) and works with or without GTFO.EZ installed. It was called GTFO.AbsurdItems before its first release.
@@ -278,7 +278,7 @@ Thunderstore requires `manifest.json`'s `version_number` to be strict `x.y.z`, s
 The GTFO.EZ family - GTFO.EZ, GTFO.EZ.AbsurdWeapons, GTFO.EZ.AbsurdMoves and GTFO.EZ.AbsurdItems -
 shares one version number, so a matching set is easy to spot: the companions' first release is
 **v13**, in step with GTFO.EZ (not v1), and every release of the family bumps all four together
-(current: v20).
+(released: v21; v22 is next, published with the family from GTFO.EZ).
 
 ## Building
 
@@ -305,17 +305,20 @@ src/GTFO.EZ.AbsurdItems/
   GrenadePanic.cs        Host: an enemy with a plasma stuck to it stops targeting players and runs
   StimPack.cs            Stim Pack consumable: I2-LP clone, overheal, damage boost
   Blast.cs               The grenades' explosion, area damage, padlock damage, model and flash
-  Sounds.cs              The grenades' [Sounds] events
-  HostLevelSettings.cs   The host's level settings in someone else's lobby (filled by GTFO.EZ)
+  Sounds.cs              The grenades' [Sounds] events, played through Shared's GameSounds
+  HostLevelSettings.cs   The host's level settings in someone else's lobby (filled by GTFO.EZ; the
+                         swap is Shared's HostValues)
   ConfigImport.cs        Carries moved settings over from GTFO.EZ's and GTFO.EZ.AbsurdWeapons' cfgs, once
+  ConfigMigrations.cs    This mod's changed defaults, moved once by Shared's ConfigDefaults
   DataBlocks.cs          Datablock cloning
   Pure/Formulas.cs       The items' numbers (no game types; unit tested)
   Pure/HaloGrenades.cs   Halo 3's grenade values converted to metres, with sources (unit tested)
   LocalPlayerDamage.cs   Tells your own damage component from the host's bots'
   NonNegative.cs         Holds percentage and weight settings at 0 or more
   KitLoot.cs             The kit loot lottery Consumables Are Kits fills (here since GAI-T63; only this mod uses it)
-  Shared/                linked from external/GTFO.EZ.Shared (a git submodule; change it there):
-                         SharedOwner, the Insert/Delete toggles, MessageHelper and RemoteEvents
+  Shared/                linked from external/GTFO.EZ.Shared (a git submodule, pinned at 3f4d61a; change it
+                         there): SharedOwner, the Insert/Delete toggles, MessageHelper, RemoteEvents,
+                         GameSounds, ConfigDefaults and HostValues
 tests/GTFO.EZ.AbsurdItems.Tests/  NUnit tests for Pure/ - `dotnet test tests/GTFO.EZ.AbsurdItems.Tests`, no game needed
 package/                 Thunderstore manifest, icon (256x256, from logo.png), README and changelog
 logo.png                 Full-size logo

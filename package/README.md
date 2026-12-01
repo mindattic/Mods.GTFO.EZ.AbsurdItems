@@ -1,6 +1,6 @@
 # GTFO.EZ.AbsurdItems
 
-*(Listed on Thunderstore as `GtfoEZAbsurdItems`. Package names there can only use letters, numbers
+*(Listed on Thunderstore as [`GtfoEZAbsurdItems`](https://thunderstore.io/c/gtfo/p/MindAttic/GtfoEZAbsurdItems/). Package names there can only use letters, numbers
 and underscores, so they can't contain a period.)*
 
 GTFO.EZ.AbsurdItems is a GTFO.EZ companion mod, built on [GTFO.EZ](https://github.com/mindattic/GTFO.EZ)'s core: it carries GTFO.EZ's shared code (the Insert/Delete infinite health and ammo toggles, and MessageHelper, which puts on-screen messages wherever they fit) and works with or without GTFO.EZ installed. It was called GTFO.AbsurdItems before its first release.
@@ -40,7 +40,9 @@ Uncommon) adds max health, healed too; each **Aggressive** (Rare) adds damage to
 melee; each **Muted** (Common) makes you harder for enemies to detect, capped at 75%. A checkpoint
 restart that puts an artifact back in the level takes its buff off again. Every player's pickups
 count on every game, so the host's enemies hear the Muted and each player's own hits carry the
-Aggressive; max health only changes on your own game.
+Aggressive; max health only changes on your own game. Every pickup is also announced in everyone's
+event log - "Bob picked up a Bold artifact: +5% max health, Bold x3" - followed by the team's tally,
+e.g. "Team artifacts - Bob: Bold 3 | Amy: Aggressive 1, Muted 2".
 
 ### `[Artifacts]`
 
@@ -69,7 +71,9 @@ A small glowing marker - a cosmetic stand-in for a glow stick, no pickup behavio
 wherever the team has already been or already looted: a resource container (locker/case) opened, a
 door unlocked, a door opened, or a new area walked into for the first time. A glance at the trail
 says what's already been picked over and which way you've already come. Each marker drops once per
-container, door or area for the level - a checkpoint restart doesn't duplicate them.
+container, door or area for the level - a checkpoint restart doesn't duplicate them. New-area
+markers are dropped for every agent - you, your teammates and bots - each in that player's own
+colour, so the trail shows who has been where (one marker per player per area).
 
 ### `[Breadcrumbs]`
 
@@ -78,7 +82,7 @@ container, door or area for the level - a checkpoint restart doesn't duplicate t
 | `Mark Opened Containers` | true | Drops a marker at a resource container (locker/case) the moment it's opened. |
 | `Mark Unlocked Doors` | true | Drops a marker at a door the moment it's unlocked. |
 | `Mark Opened Doors` | true | Drops a marker at a door the moment it's opened. |
-| `Mark New Areas` | true | Drops a marker the first time you walk into a new area. |
+| `Mark New Areas` | true | Drops a marker, in that player's colour, the first time anyone (you, a teammate or a bot) walks into a new area. |
 
 ## Consumables are kits
 
@@ -283,14 +287,20 @@ src/GTFO.EZ.AbsurdItems/
   GrenadePanic.cs        Host: an enemy with a plasma stuck to it stops targeting players and runs
   StimPack.cs            Stim Pack consumable: I2-LP clone, overheal, damage boost
   Blast.cs               The grenades' explosion, area damage, padlock damage, model and flash
-  Sounds.cs              The grenades' [Sounds] events
-  HostLevelSettings.cs   The host's level settings in someone else's lobby (filled by GTFO.EZ)
+  Sounds.cs              The grenades' [Sounds] events, played through Shared's GameSounds
+  HostLevelSettings.cs   The host's level settings in someone else's lobby (filled by GTFO.EZ; the
+                         swap is Shared's HostValues)
   ConfigImport.cs        Carries moved settings over from GTFO.EZ's and GTFO.EZ.AbsurdWeapons' cfgs, once
+  ConfigMigrations.cs    This mod's changed defaults, moved once by Shared's ConfigDefaults
   DataBlocks.cs          Datablock cloning
   Pure/Formulas.cs       The items' numbers (no game types; unit tested)
   Pure/HaloGrenades.cs   Halo 3's grenade values converted to metres, with sources (unit tested)
   LocalPlayerDamage.cs   Tells your own damage component from the host's bots'
   NonNegative.cs         Holds percentage and weight settings at 0 or more
+  KitLoot.cs             The kit loot lottery Consumables Are Kits fills (only this mod uses it)
+  Shared/                linked from external/GTFO.EZ.Shared (a git submodule, pinned at 3f4d61a; change it
+                         there): SharedOwner, the Insert/Delete toggles, MessageHelper, RemoteEvents,
+                         GameSounds, ConfigDefaults and HostValues
 package/                 Thunderstore manifest, icon (256x256, from logo.png), README and changelog
 logo.png                 Full-size logo
 ```

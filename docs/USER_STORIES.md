@@ -68,7 +68,7 @@ _Nothing recorded yet._
 | GAI-T45 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended bughunt loop, no concrete defect |
 | GAI-T46 | 2026-11-27 | feature | open | AbsurdItems is documented and ready for the v22 family release | — |
 | GAI-T47 | 2026-11-27 | feature | open | AGENTS.md carries the GTFO.EZ compatibility golden rule, and docs/overview.md and package/README.md match v22 | — |
-| GAI-T48 | 2026-11-27 | docs | open | docs/overview.md and package/README.md match v22: host-following loot settings (HostLevelSettings), Frag/Plasma grenades, artifact tally, and a link to the Thunderstore listing GtfoEZAbsurdItems | — |
+| GAI-T48 | 2026-11-27 | docs | closed | docs/overview.md and package/README.md match v22: host-following loot settings (HostLevelSettings), Frag/Plasma grenades, artifact tally, and a link to the Thunderstore listing GtfoEZAbsurdItems | docs/overview.md, package/README.md, package/CHANGELOG.md (commit named GAI-T48) |
 | GAI-T49 | 2026-11-27 | feature | wont-do | MS-59 check #2 (exists) fails: Thunderstore listing MindAttic/GtfoEZAbsurdItems shows the milestone release | portfolio reset: covered by the milestone's own tasks; the check passes when they are done (steward does not re-propose a declined check ticket) |
 | GAI-T50 | 2026-11-29 | feature | closed | Replace the README-rendered GitHub Page with a marketing brochure (.github/brochure.json, shared Agency generator, MAT-T356) | 86c37d5 |
 | GAI-T51 | 2026-11-29 | chore | closed | README.md becomes the standard short pointer to the repo's MindAttic docs wiki page; its full content moves to docs/overview.md, the wiki front page (MAT-T355) | — |
