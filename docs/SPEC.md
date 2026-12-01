@@ -47,7 +47,7 @@ GTFO.EZ is written down, and the docs match v22. No new items are added.
 - **S1.2.3 Frag and Plasma Grenades** — GAI-T37 — built. Evidence: b0e06f0.
   Acceptance: Given a Plasma Grenade thrown at a wall or enemy, when it hits, then it sticks and blows 0.9 s later.
 - **S1.2.4 Stim Pack** — GAI-T60 — built
-- **S1.2.5 Grenade sounds from Shared (debt)** — GAI-T70 — open
+- **S1.2.5 Grenade sounds from Shared (debt)** — GAI-T70 — built
   Acceptance: Given a grenade throw, bounce or stick, then its sound plays through Mods.GTFO.EZ.Shared's `GameSounds`
   (GES-T32); the mod keeps its `[Sounds]` settings and the per-key rate limit.
 - **S1.2.6 Blast plumbing from Shared (debt)** — GAI-T71 — open
