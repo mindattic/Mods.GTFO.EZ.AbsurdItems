@@ -1,6 +1,6 @@
-using System;
 using System.Collections.Generic;
 using BepInEx.Configuration;
+using MindAttic.GTFO.Shared;
 using UnityEngine;
 
 namespace GTFO.EZ.AbsurdItems;
@@ -9,6 +9,8 @@ namespace GTFO.EZ.AbsurdItems;
 /// The grenades' sounds, picked from the game's own Wwise events. Each is a config entry
 /// holding the event's name (<c>[Sounds]</c>; empty = silent), so they can be re-picked without a
 /// rebuild. Events with "2D" in the name are first-person only, so they play for the local player alone.
+/// Playing an event by name is the family's one <see cref="GameSounds"/> (GTFO.EZ.Shared, GES-T32); this mod
+/// keeps its own settings and the per-key rate limit.
 /// </summary>
 internal static class Sounds
 {
@@ -23,21 +25,9 @@ internal static class Sounds
     }
 
     // `local`: whether the event's source is the local player (a "2D" event only plays for them).
-    internal static void Play(string eventName, Vector3 position, bool local = true)
-    {
-        if (string.IsNullOrWhiteSpace(eventName)) return;
-        if (!local && eventName.IndexOf("2D", StringComparison.OrdinalIgnoreCase) >= 0) return;
-        try
-        {
-            CellSound.Post(eventName.Trim(), position);
-        }
-        catch (Exception e)
-        {
-            if (failed.Add(eventName)) Plugin.Logger.LogWarning($"GTFO.EZ.AbsurdItems couldn't play sound '{eventName}': {e.Message}");
-        }
-    }
+    internal static void Play(string eventName, Vector3 position, bool local = true) =>
+        GameSounds.Play(eventName, position, Plugin.NAME, local);
 
-    private static readonly HashSet<string> failed = new();
     private static readonly Dictionary<string, float> lastPlayed = new();
 
     // Play, but no more than once per `interval` seconds for `key`.
