@@ -85,13 +85,13 @@ GTFO.EZ is written down, and the docs match v22. No new items are added.
   Acceptance: Given datablock cloning, the own-player check, setting ranges and the modded-item name mark, then each
   is Mods.GTFO.EZ.Shared's one helper. Needs a pulled-forward Shared story first.
 
-### E2. AbsurdItems v22 release — GAI-T46 — MS-59
-#### F2.1 Compatibility rule and docs match v22 — GAI-T47 — MS-59
+### E2. AbsurdItems v22 release — GAI-T46 — built (MS-59)
+#### F2.1 Compatibility rule and docs match v22 — GAI-T47 — built (MS-59)
 - **S2.1.1 GTFO.EZ compatibility golden rule in AGENTS.md** — GAI-T33 — built
   Acceptance: Given AGENTS.md, when read, then it carries the same compatibility rule as GTFO.EZ's (G.EZ-T112).
 - **S2.1.2 Docs match v22** — GAI-T48 — built
   Acceptance: Given `docs/overview.md` and `package/README.md`, when read, then they cover HostLevelSettings, the grenades, the artifact tally and link the listing.
-- **Membrane: Docs and compatibility rule works as one** — GAI-T74 — MS-59
+- **Membrane: Docs and compatibility rule works as one** — GAI-T74 — built
   Acceptance: Given the rule and both docs, when every GUID, ordering attribute, .cfg section/key and Shared file they
   name is checked against the source and GTFO.EZ's rule, then all match; the check is recorded in the close note (R9).
 The v22 package itself ships with the family release (G.EZ-T143 in Mods.GTFO.EZ).
