@@ -156,7 +156,7 @@ internal static class Grenades
 
     // GAI-T36: each grenade pickup lying in the level holds PickupCountMin-PickupCountMax of them, a
     // whole number picked from the pickup's own level-generation seed - the same on every machine, so
-    // whoever picks it up, host or client, gets the same number. GTFO.EZ.Shared's KitLoot postfixes
+    // whoever picks it up, host or client, gets the same number. KitLoot (KitLoot.cs) postfixes
     // these same two methods for the kits; each leaves the other's items alone. GTFO.EZ doesn't patch them.
     [HarmonyPatch(typeof(LG_PickupItem), nameof(LG_PickupItem.SetupAsConsumable), new[] { typeof(int), typeof(uint) })]
     [HarmonyPostfix]

@@ -29,9 +29,9 @@ Grenades, an overheal Stim Pack, and loot made of a few small kits.
    ├─ ArtifactBuffs / ArtifactGlow / Breadcrumbs
    ├─ Grenades / HaloGrenade / GrenadePanic / Blast   (Pure/HaloGrenades.cs constants)
    ├─ StimPack / LocalPlayerDamage
-   ├─ ConsumablesAreKits (+ Shared KitLoot)
+   ├─ ConsumablesAreKits (+ KitLoot)
    └─ HostLevelSettings (host's [Loot] values, handed over by GTFO.EZ)
- external/GTFO.EZ.Shared (SharedOwner, InfiniteToggles, MessageHelper, RemoteEvents, KitLoot)
+ external/GTFO.EZ.Shared (SharedOwner, InfiniteToggles, MessageHelper, RemoteEvents)
 ```
 ### 4.1 Projects
 `src/GTFO.EZ.AbsurdItems` (plugin, `Pure/` formulas), `tests/GTFO.EZ.AbsurdItems.Tests`, `package/`.
