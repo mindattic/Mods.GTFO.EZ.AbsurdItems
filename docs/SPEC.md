@@ -87,7 +87,7 @@ GTFO.EZ is written down, and the docs match v22. No new items are added.
 
 ### E2. AbsurdItems v22 release — GAI-T46 — MS-59
 #### F2.1 Compatibility rule and docs match v22 — GAI-T47 — MS-59
-- **S2.1.1 GTFO.EZ compatibility golden rule in AGENTS.md** — GAI-T33 — MS-59
+- **S2.1.1 GTFO.EZ compatibility golden rule in AGENTS.md** — GAI-T33 — built
   Acceptance: Given AGENTS.md, when read, then it carries the same compatibility rule as GTFO.EZ's (G.EZ-T112).
 - **S2.1.2 Docs match v22** — GAI-T48 — MS-59
   Acceptance: Given `docs/overview.md` and `package/README.md`, when read, then they cover HostLevelSettings, the grenades, the artifact tally and link the listing.

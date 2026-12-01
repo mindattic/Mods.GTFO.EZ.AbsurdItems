@@ -53,7 +53,7 @@ _Nothing recorded yet._
 | GAI-T30 | 2026-11-01 | chore | closed | Cut the v19 release: bug-hunt pass found no new issues in kits/grenades/artifacts, bump VERSION/manifest, rebuild and repackage dist/ | 2cb80f7 on main; dotnet build 0 warnings/0 errors; dist/GTFO.EZ.AbsurdItems-19.0.0.zip built |
 | GAI-T31 | 2026-11-02 | fix | closed | Bughunt sweep, two passes: find and fix real bugs across tracked source (user request 2026-11-02) | — |
 | GAI-T32 | 2026-11-02 | fix | closed | Fix the open items the 2026-11-02 bughunt left for decision (host grenade removal waits for thrower fuse, reset fuse on reused glowsticks) | — |
-| GAI-T33 | 2026-11-05 | docs | open | Add golden-rule compatibility note to AGENTS.md (mirrors GTFO.EZ's G.EZ-T112 note) | — |
+| GAI-T33 | 2026-11-05 | docs | closed | Add golden-rule compatibility note to AGENTS.md (mirrors GTFO.EZ's G.EZ-T112 note) | AGENTS.md 'Golden rule: GTFO.EZ compatibility' (commit named GAI-T33) |
 | GAI-T34 | 2026-11-05 | chore | closed | Bump BepInExPack_GTFO dependency to 3.2.4 and release v20.0.0 | already done: b8044fc + a5a0ee2 (v20.0.0, BepInExPack 3.2.4) |
 | GAI-T35 | 2026-11-05 | docs | closed | Audit README(s) for accuracy against current code/config and v20 release | already done: fcf15ed (README v20 audit) |
 | GAI-T36 | 2026-11-06 | feature | closed | A Hand Grenade pickup gives 2-5 grenades (random) instead of one, and the grenade carry cap is 20 | 46e29c8 |
