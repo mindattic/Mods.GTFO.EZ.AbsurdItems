@@ -17,6 +17,7 @@ are written by agents and kept on regeneration; a folder row (ending in `/`) cov
 | `src/GTFO.EZ.AbsurdItems/Blast.cs` | GAI-T71 | assigned | debt: blast plumbing copied from AbsurdWeapons and drifted, to one copy in Shared (R14); GrenadeModel moves to the grenade code |
 | `src/GTFO.EZ.AbsurdItems/Breadcrumbs.cs` | GAI-T56 | assigned | breadcrumbs (S1.1.3) |
 | `src/GTFO.EZ.AbsurdItems/ConfigImport.cs` | GAI-T8 | assigned | old settings carried over once from GTFO.EZ and AbsurdWeapons (F1.4); history credited GAI-T37 (R12) |
+| `src/GTFO.EZ.AbsurdItems/ConfigMigrations.cs` | GAI-T66 | assigned | this mod's changed-defaults table (S1.4.4) and the one-time carry of its old marker; the scheme is Shared's ConfigDefaults since GAI-T68 |
 | `src/GTFO.EZ.AbsurdItems/ConsumablesAreKits.cs` | GAI-T57 | assigned | consumables as kits and the loot mix (S1.2.1, S1.2.2: one feature, R1); history credited the host-settings fix GAI-T40 (R12) |
 | `src/GTFO.EZ.AbsurdItems/DataBlocks.cs` | GAI-T72 | assigned | debt: datablock clone copied in AbsurdWeapons, to Shared (R14) |
 | `src/GTFO.EZ.AbsurdItems/GrenadePanic.cs` | GAI-T37 | assigned | an enemy a Plasma Grenade sticks to panics (S1.2.3) |

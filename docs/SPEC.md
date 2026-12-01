@@ -73,7 +73,7 @@ GTFO.EZ is written down, and the docs match v22. No new items are added.
   Acceptance: Given a key moved here from GTFO.EZ or AbsurdWeapons and not yet in this mod's .cfg, when the mod loads, then the old file's value is copied once.
 - **S1.4.4 Changed defaults reach old configs** — GAI-T66 — built. Evidence: 46e29c8.
   Acceptance: Given a setting still on its old default, when the mod loads, then it moves to the new default once; a value the player set is never touched.
-- **S1.4.5 Defaults from Shared (debt)** — GAI-T68 — open
+- **S1.4.5 Defaults from Shared (debt)** — GAI-T68 — built
   Acceptance: Given S1.4.4, then it runs on Mods.GTFO.EZ.Shared's `ConfigDefaults` (GES-T30), the old marker carried
   over so nothing re-runs; the mod keeps only its migration table.
 
