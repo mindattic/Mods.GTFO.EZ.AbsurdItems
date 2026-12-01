@@ -47,6 +47,7 @@ public class Plugin : BasePlugin
         Sounds.Bind(Config);
         ConfigImport.Apply(Config); // after every Bind: values from GTFO.EZ's / GTFO.EZ.AbsurdWeapons' cfgs, once
         ConfigMigrations.Apply(Config); // after the import, so an imported old default moves on too
+        HostLevelSettings.Init(Config); // the host's level settings, swapped in while GTFO.EZ hands them over
         ClassInjector.RegisterTypeInIl2Cpp<BurstFlash>();
         ClassInjector.RegisterTypeInIl2Cpp<GlowstickGrenadeFuse>();
         ClassInjector.RegisterTypeInIl2Cpp<HaloGrenade>();

@@ -63,6 +63,7 @@
     <Compile Include="..\..\external\GTFO.EZ.Shared\RemoteEvents.cs" Link="Shared\RemoteEvents.cs" />
     <Compile Include="..\..\external\GTFO.EZ.Shared\GameSounds.cs" Link="Shared\GameSounds.cs" />
     <Compile Include="..\..\external\GTFO.EZ.Shared\ConfigDefaults.cs" Link="Shared\ConfigDefaults.cs" />
+    <Compile Include="..\..\external\GTFO.EZ.Shared\HostValues.cs" Link="Shared\HostValues.cs" />
   </ItemGroup>
 
 </Project>

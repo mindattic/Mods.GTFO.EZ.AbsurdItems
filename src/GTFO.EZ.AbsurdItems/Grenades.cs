@@ -176,7 +176,7 @@ internal static class Grenades
             var type = Of(item?.ItemDataBlock);
             if (item == null || type == null) return;
 
-            var count = Formulas.GrenadePickupCount(seed, HostLevelSettings.Effective(type.PickupMin), HostLevelSettings.Effective(type.PickupMax));
+            var count = Formulas.GrenadePickupCount(seed, type.PickupMin.Value, type.PickupMax.Value);
             var custom = item.GetCustomData();
             if (custom.ammo == count) return;
             custom.ammo = count;
@@ -195,11 +195,11 @@ internal static class Grenades
     private static readonly bool[] added = new bool[2];
 
     // The game's own roll stays in range; SetPickupCount then settles each pickup on a whole count.
-    // Effective: the host's PickupCountMin/Max in someone else's lobby (GAI-T40).
+    // In someone else's lobby PickupCountMin/Max hold the host's values (HostLevelSettings, GAI-T40).
     private static void SetPickupRange(ItemDataBlock item, GrenadeType type)
     {
-        item.ConsumableAmmoMin = Mathf.Max(1, HostLevelSettings.Effective(type.PickupMin));
-        item.ConsumableAmmoMax = Mathf.Max(item.ConsumableAmmoMin, HostLevelSettings.Effective(type.PickupMax));
+        item.ConsumableAmmoMin = Mathf.Max(1, type.PickupMin.Value);
+        item.ConsumableAmmoMax = Mathf.Max(item.ConsumableAmmoMin, type.PickupMax.Value);
     }
 
     // The host's pickup counts arrived (or were dropped): the registered items' ranges follow.

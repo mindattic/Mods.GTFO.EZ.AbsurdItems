@@ -61,7 +61,7 @@ GTFO.EZ is written down, and the docs match v22. No new items are added.
 - **S1.3.2 Loot settings follow the host** — GAI-T40 — built. Evidence: becaa92.
   Acceptance: Given a client in the host's lobby, when the level builds, then the host's `[Loot]` values are used and the client's `.cfg` is not written.
 - **S1.3.3 GtfoEZAbsurdItems on Thunderstore** — GAI-T62 — built. Evidence: v21.0.0 (8571d01); `build.ps1` builds the zip.
-- **S1.3.4 Host values from Shared (debt)** — GAI-T69 — open
+- **S1.3.4 Host values from Shared (debt)** — GAI-T69 — built
   Acceptance: Given S1.3.2, then it runs on Mods.GTFO.EZ.Shared's `HostValues` (GES-T31); the mod keeps the public
   `HostLevelSettings` facade GTFO.EZ finds by reflection.
 
